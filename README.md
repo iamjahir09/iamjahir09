@@ -29,8 +29,12 @@
 
 <div align="center">
 
-<a href="https://jahir-portfolio-six.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-4A4A4A?style=for-the-badge&logo=googlechrome&logoColor=white" /><img src="https://img.shields.io/badge/WEBSITE-181717?style=for-the-badge" /></a><a href="https://www.linkedin.com/in/jahir-shaikh"><img src="https://img.shields.io/badge/LINKEDIN-4A4A4A?style=for-the-badge&logo=linkedin&logoColor=white" /><img src="https://img.shields.io/badge/Jahir%20Shaikh-0A66C2?style=for-the-badge" /></a><a href="mailto:jahirshaikh162003@gmail.com"><img src="https://img.shields.io/badge/EMAIL-4A4A4A?style=for-the-badge&logo=gmail&logoColor=white" /><img src="https://img.shields.io/badge/jahirshaikh162003%40gmail.com-D14836?style=for-the-badge" /></a><a href="https://www.instagram.com/iamjahir_09"><img src="https://img.shields.io/badge/INSTAGRAM-4A4A4A?style=for-the-badge&logo=instagram&logoColor=white" /><img src="https://img.shields.io/badge/iamjahir__09-E4405F?style=for-the-badge" /></a>
+<a href="https://jahir-portfolio-six.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-4A4A4A?style=for-the-badge&logo=googlechrome&logoColor=white" /><img src="https://img.shields.io/badge/WEBSITE-181717?style=for-the-badge" /></a><a href="https://www.linkedin.com/in/jahir-shaikh"><img src="https://img.shields.io/badge/LINKEDIN-4A4A4A?style=for-the-badge&logo=linkedin&logoColor=white" /><img src="https://img.shields.io/badge/Jahir%20Shaikh-0A66C2?style=for-the-badge" /></a><a href="mailto:jahirshaikh162003@gmail.com"><img src="https://img.shields.io/badge/EMAIL-4A4A4A?style=for-the-badge&logo=gmail&logoColor=white" /><img src="https://img.shields.io/badge/jahirshaikh162003%40gmail.com-D14836?style=for-the-badge" /></a><a href="https://www.instagram.com/iamjahir_09"><img src="https://img.shields.io/badge/INSTAGRAM-4A4A4A?style=for-the-badge&logo=instagram&logoColor=white" /><img src="https://img.shields.io/badge/iamjahir__09-E4405F?style=for-the-badge" /></a><a href="./assets/Jahir_Shaikh_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-4A4A4A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /><img src="https://img.shields.io/badge/VIEW%20RESUME-8A2BE2?style=for-the-badge" /></a>
+
 <br/>
+
+</div>
+
 </div>
 
 ## 🛠️ Tech Stack
